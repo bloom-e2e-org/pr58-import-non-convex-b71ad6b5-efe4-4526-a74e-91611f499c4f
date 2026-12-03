@@ -1,0 +1,1 @@
+Show the mention, not its token (T-37)
