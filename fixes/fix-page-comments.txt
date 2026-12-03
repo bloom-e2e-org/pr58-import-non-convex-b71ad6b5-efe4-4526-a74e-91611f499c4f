@@ -1,0 +1,1 @@
+Keep comments on a renamed page (T-39)
